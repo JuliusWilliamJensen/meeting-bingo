@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meeting bingo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Meeting bingo</h1>
+    <p id="status" role="status"></p>
+  </header>
+
+  <main id="card"></main>
+
+  <div class="actions">
+    <button id="new">New card</button>
+    <button id="clear">Clear marks</button>
+    <button id="print">Print</button>
+  </div>
+
+  <details>
+    <summary>Edit phrases</summary>
+    <p>One per line, at least 24. Saving deals a new card.</p>
+    <textarea id="words" rows="14" aria-label="Phrases"></textarea>
+    <p id="error" role="alert"></p>
+    <button id="save">Save</button>
+    <button id="reset">Back to the default list</button>
+  </details>
+
+  <script src="words.js"></script>
+  <script src="card.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

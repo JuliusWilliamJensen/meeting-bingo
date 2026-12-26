@@ -1,0 +1,95 @@
+body {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 1rem;
+  font: 1rem/1.4 Georgia, serif;
+  color: #222;
+  background: #f6f3ea;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+}
+
+#status {
+  margin: 0;
+  font-weight: bold;
+  color: #a3321f;
+}
+
+#card {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border: 1px solid #222;
+  border-width: 1px 0 0 1px;
+}
+
+#card button {
+  aspect-ratio: 1;
+  padding: 0.3rem;
+  border: 1px solid #222;
+  border-width: 0 1px 1px 0;
+  border-radius: 0;
+  font: inherit;
+  font-size: clamp(0.6rem, 2.2vw, 0.95rem);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+  color: inherit;
+  background: #fff;
+  cursor: pointer;
+}
+
+#card button[aria-pressed="true"] {
+  background: #e9d58c;
+}
+
+#card button.won {
+  background: #a3321f;
+  color: #fff;
+}
+
+#card button:disabled {
+  cursor: default;
+}
+
+button:focus-visible {
+  outline: 3px solid #1d5c7a;
+  outline-offset: -3px;
+}
+
+.actions {
+  margin: 1rem 0;
+}
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+}
+
+#error {
+  color: #a3321f;
+}
+
+@media print {
+  .actions,
+  details,
+  #status {
+    display: none;
+  }
+
+  body {
+    background: none;
+  }
+
+  #card button.won {
+    color: inherit;
+  }
+}
